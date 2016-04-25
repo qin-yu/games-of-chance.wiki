@@ -1,5 +1,9 @@
 #Welcome to the games-of-chance wiki!
 * [YouTube Video](https://www.youtube.com/channel/UCZcbRp_10JbU5vp64sJhnHQ)
+.  
+.  
+.  
+.  
 
 ***
 
