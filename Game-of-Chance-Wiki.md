@@ -1,9 +1,8 @@
 #Welcome to the games-of-chance wiki!
-* [YouTube Video](https://www.youtube.com/channel/UCZcbRp_10JbU5vp64sJhnHQ)
-.  
-.  
-.  
-.  
+* [YouTube Video](https://www.youtube.com/channel/UCZcbRp_10JbU5vp64sJhnHQ)  
+
+##UI Design for Submission
+![UI Design for submission](https://github.com/app-team-10/games-of-chance/blob/master/imageForDemo/Screen%20Shot%202016-04-27%20at%2018.22.51.png)
 
 ***
 
